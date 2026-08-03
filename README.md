@@ -208,7 +208,6 @@ If you found **Smart Framing AI** useful or inspiring, please consider giving th
 
 * 💼 LinkedIn: https://www.linkedin.com/in/kishor-s-v
 * 💻 GitHub: https://github.com/kishorsv
-* 🌐 Portfolio: https://kishorsv.lovable.app
 
 ---
 
