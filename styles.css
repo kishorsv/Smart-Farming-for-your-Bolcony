@@ -1,0 +1,238 @@
+@import "tailwindcss" source(none);
+@source "../src";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *, .night *));
+
+/* ===== Forest & Moss Design System ===== */
+/* Font loaded via <link> in root route head */
+
+@theme inline {
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --radius-2xl: calc(var(--radius) + 8px);
+  --radius-3xl: calc(var(--radius) + 12px);
+  --radius-4xl: calc(var(--radius) + 16px);
+
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-ring-offset-background: var(--background);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+
+  /* Custom Verdiq tokens */
+  --color-leaf: var(--leaf);
+  --color-leaf-light: var(--leaf-light);
+  --color-leaf-dark: var(--leaf-dark);
+  --color-moss: var(--moss);
+  --color-cream: var(--cream);
+  --color-earth: var(--earth);
+  --color-sand: var(--sand);
+  --color-forest: var(--forest);
+  --color-sage: var(--sage);
+  --color-emerald: var(--emerald);
+
+  --font-display: "Lora", serif;
+  --font-body: "Nunito Sans", sans-serif;
+
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+}
+
+:root {
+  --radius: 0.75rem;
+
+  /* Forest & Moss palette */
+  --background: oklch(0.97 0.01 95);
+  --foreground: oklch(0.18 0.03 145);
+  --card: oklch(1 0 0);
+  --card-foreground: oklch(0.18 0.03 145);
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.18 0.03 145);
+  --primary: oklch(0.35 0.09 145);
+  --primary-foreground: oklch(0.98 0.01 95);
+  --secondary: oklch(0.93 0.02 130);
+  --secondary-foreground: oklch(0.25 0.04 145);
+  --muted: oklch(0.93 0.02 130);
+  --muted-foreground: oklch(0.48 0.03 130);
+  --accent: oklch(0.88 0.05 145);
+  --accent-foreground: oklch(0.18 0.03 145);
+  --destructive: oklch(0.58 0.22 25);
+  --destructive-foreground: oklch(0.98 0.01 95);
+  --border: oklch(0.88 0.02 130);
+  --input: oklch(0.88 0.02 130);
+  --ring: oklch(0.35 0.09 145);
+  --chart-1: oklch(0.4 0.1 145);
+  --chart-2: oklch(0.55 0.08 145);
+  --chart-3: oklch(0.65 0.06 145);
+  --chart-4: oklch(0.75 0.04 145);
+  --chart-5: oklch(0.85 0.03 145);
+
+  /* Custom Verdiq colors */
+  --leaf: oklch(0.35 0.09 145);
+  --leaf-light: oklch(0.55 0.08 145);
+  --leaf-dark: oklch(0.22 0.06 145);
+  --moss: oklch(0.45 0.07 145);
+  --cream: oklch(0.96 0.02 95);
+  --earth: oklch(0.55 0.06 70);
+  --sand: oklch(0.9 0.03 90);
+  --forest: oklch(0.22 0.06 145);
+  --sage: oklch(0.75 0.04 145);
+  --emerald: oklch(0.6 0.12 155);
+
+  --sidebar: oklch(0.97 0.01 95);
+  --sidebar-foreground: oklch(0.18 0.03 145);
+  --sidebar-primary: oklch(0.35 0.09 145);
+  --sidebar-primary-foreground: oklch(0.98 0.01 95);
+  --sidebar-accent: oklch(0.93 0.02 130);
+  --sidebar-accent-foreground: oklch(0.25 0.04 145);
+  --sidebar-border: oklch(0.88 0.02 130);
+  --sidebar-ring: oklch(0.35 0.09 145);
+}
+
+.dark {
+  --background: oklch(0.14 0.03 145);
+  --foreground: oklch(0.95 0.01 95);
+  --card: oklch(0.18 0.03 145);
+  --card-foreground: oklch(0.95 0.01 95);
+  --popover: oklch(0.18 0.03 145);
+  --popover-foreground: oklch(0.95 0.01 95);
+  --primary: oklch(0.75 0.08 145);
+  --primary-foreground: oklch(0.14 0.03 145);
+  --secondary: oklch(0.25 0.04 145);
+  --secondary-foreground: oklch(0.95 0.01 95);
+  --muted: oklch(0.25 0.04 145);
+  --muted-foreground: oklch(0.65 0.04 130);
+  --accent: oklch(0.3 0.05 145);
+  --accent-foreground: oklch(0.95 0.01 95);
+  --destructive: oklch(0.55 0.2 25);
+  --destructive-foreground: oklch(0.95 0.01 95);
+  --border: oklch(1 0 0 / 10%);
+  --input: oklch(1 0 0 / 15%);
+  --ring: oklch(0.75 0.08 145);
+
+  --leaf: oklch(0.75 0.08 145);
+  --leaf-light: oklch(0.6 0.07 145);
+  --leaf-dark: oklch(0.85 0.06 145);
+  --moss: oklch(0.55 0.06 145);
+  --cream: oklch(0.2 0.02 95);
+  --earth: oklch(0.4 0.05 70);
+  --sand: oklch(0.3 0.03 90);
+  --forest: oklch(0.85 0.06 145);
+  --sage: oklch(0.45 0.04 145);
+  --emerald: oklch(0.5 0.1 155);
+
+  --sidebar: oklch(0.18 0.03 145);
+  --sidebar-foreground: oklch(0.95 0.01 95);
+  --sidebar-primary: oklch(0.75 0.08 145);
+  --sidebar-primary-foreground: oklch(0.14 0.03 145);
+  --sidebar-accent: oklch(0.25 0.04 145);
+  --sidebar-accent-foreground: oklch(0.95 0.01 95);
+  --sidebar-border: oklch(1 0 0 / 10%);
+  --sidebar-ring: oklch(0.75 0.08 145);
+}
+
+.night {
+  --background: oklch(0.16 0.02 80);
+  --foreground: oklch(0.92 0.02 85);
+  --card: oklch(0.2 0.03 80);
+  --card-foreground: oklch(0.92 0.02 85);
+  --popover: oklch(0.2 0.03 80);
+  --popover-foreground: oklch(0.92 0.02 85);
+  --primary: oklch(0.7 0.07 130);
+  --primary-foreground: oklch(0.14 0.03 145);
+  --secondary: oklch(0.28 0.04 80);
+  --secondary-foreground: oklch(0.92 0.02 85);
+  --muted: oklch(0.28 0.04 80);
+  --muted-foreground: oklch(0.65 0.04 100);
+  --accent: oklch(0.35 0.05 90);
+  --accent-foreground: oklch(0.92 0.02 85);
+  --destructive: oklch(0.55 0.18 30);
+  --destructive-foreground: oklch(0.95 0.01 95);
+  --border: oklch(0.3 0.03 80 / 40%);
+  --input: oklch(0.3 0.03 80 / 50%);
+  --ring: oklch(0.7 0.07 130);
+
+  --leaf: oklch(0.7 0.07 130);
+  --leaf-light: oklch(0.58 0.06 120);
+  --leaf-dark: oklch(0.82 0.05 110);
+  --moss: oklch(0.52 0.05 110);
+  --cream: oklch(0.22 0.02 80);
+  --earth: oklch(0.45 0.04 65);
+  --sand: oklch(0.35 0.03 80);
+  --forest: oklch(0.82 0.05 110);
+  --sage: oklch(0.5 0.04 100);
+  --emerald: oklch(0.55 0.08 140);
+
+  --sidebar: oklch(0.2 0.03 80);
+  --sidebar-foreground: oklch(0.92 0.02 85);
+  --sidebar-primary: oklch(0.7 0.07 130);
+  --sidebar-primary-foreground: oklch(0.14 0.03 145);
+  --sidebar-accent: oklch(0.28 0.04 80);
+  --sidebar-accent-foreground: oklch(0.92 0.02 85);
+  --sidebar-border: oklch(0.3 0.03 80 / 40%);
+  --sidebar-ring: oklch(0.7 0.07 130);
+}
+
+@layer base {
+  * {
+    border-color: var(--color-border);
+  }
+
+  body {
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+    font-family: var(--font-body);
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+  }
+}
+
+/* Custom utilities */
+@utility text-balance {
+  text-wrap: balance;
+}
+
+@utility gradient-forest {
+  background: linear-gradient(135deg, var(--color-forest) 0%, var(--color-moss) 100%);
+}
+
+@utility gradient-leaf {
+  background: linear-gradient(135deg, var(--color-leaf) 0%, var(--color-emerald) 100%);
+}
+
+@utility glass-card {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}

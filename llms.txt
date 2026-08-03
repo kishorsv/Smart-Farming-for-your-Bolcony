@@ -1,0 +1,13 @@
+# Verdiq AI
+
+> AI-powered plant identification, health scanning, and smart gardening assistant.
+
+Verdiq AI helps home gardeners identify plants, diagnose diseases, and get personalized care recommendations — all powered by artificial intelligence.
+
+## Pages
+
+- [Home](/) — Landing page with features and quick access to tools
+- [AI Plant Scanner](/scanner) — Upload a plant photo for instant AI diagnosis
+- [Plant Encyclopedia](/encyclopedia) — Browse our comprehensive plant knowledge database
+- [AI Gardening Assistant](/assistant) — Chat with an AI expert for gardening advice
+- [Scan History](/history) — Review past plant scans and reports
