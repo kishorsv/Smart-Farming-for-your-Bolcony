@@ -183,3 +183,44 @@ The project demonstrates practical skills in building production-ready applicati
 AI & Full-Stack Developer passionate about building intelligent, scalable, and user-centric web applications powered by modern technologies and innovative design.
 
 *"Building the future with Artificial Intelligence and exceptional user experiences."*
+---
+
+## ⭐ Support This Project
+
+If you found **Smart Framing AI** useful or inspiring, please consider giving this repository a **⭐ Star** on GitHub. Your support motivates continuous development, new features, and future innovations.
+
+⭐ **Don't forget to Star this repository if you like it!**
+
+---
+
+## 📈 Project Status
+
+**Current Version:** v1.0.0
+**Development Status:** 🟢 Active Development
+**License:** MIT License
+**Maintained By:** Kishor S V
+
+---
+
+## 🤝 Connect With Me
+
+**Developer:** Kishor S V
+
+* 💼 LinkedIn: https://www.linkedin.com/in/kishor-s-v
+* 💻 GitHub: https://github.com/kishorsv
+* 🌐 Portfolio: https://kishorsv.lovable.app
+
+---
+
+<div align="center">
+
+# ⭐ If this project helped you, please give it a Star! ⭐
+
+**Made with ❤️ by Kishor S V**
+
+**Building intelligent products with AI, innovation, and modern web technologies.**
+
+**© 2026 Kishor S V. All Rights Reserved.**
+
+</div>
+
